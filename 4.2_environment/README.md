@@ -32,13 +32,12 @@ First, choose:
 
 ---
 
-## 3) Case B — Digital platform: <Platform name>
-
+## 3) Case B — Digital platform: <Platform name> 
+youtube
 ### 3.1 What’s public (policies, metrics)
-*Summarise what the platform or its parent company reports about energy/carbon (by scope where applicable) and any relevant targets or initiatives. Use concrete numbers where possible and cite.*
-
+YouTube is owned by Google, so its environmental impact is included within Google's wider corporate sustainability reporting. 
 ### 3.2 Operational realities & carbon‑aware opportunities (≈1 paragraph)
-*Identify the dominant workloads (e.g., video streaming vs. AI inference) and describe **one** realistic way to reduce LB emissions **without harming user experience** (e.g., time‑shifting non‑urgent batch work, region choice for background analytics, demand‑shaping during dirty hours). Cite at least one supporting source.*
+Streaming videos to millions of people every day takes a massive digital infrastructure. Every time someone hits play, electricity is drawn across data centres, internet networks
 
 ### 3.3 Water awareness (3–5 sentences)
 *If the platform operates first‑party data centres (or relies heavily on hyperscalers in water‑stressed regions), note potential WUE/peak‑day implications. If no data is available, state that and explain what should be reported.*
